@@ -1,24 +1,33 @@
 # Radar Hugging Face
 
-Généré : 2026-11-29T02:31:03.305796+00:00
+Généré : 2026-11-29T14:29:05.020323+00:00
 
 ## Delta du run
 
+- [UPDATE] silveroxides/MiniMax-H3_tests — LoRA — https://huggingface.co/silveroxides/MiniMax-H3_tests
+- [UPDATE] Harsha001/MiniMax-H3-Image-ROCmFPX — quantization — https://huggingface.co/Harsha001/MiniMax-H3-Image-ROCmFPX
+- [NEW] annahahn/jjstylenew-minimax-h3-image — LoRA — https://huggingface.co/annahahn/jjstylenew-minimax-h3-image
+- [NEW] Cy-mon/Kaia-MiniMax-H3 — base-model — https://huggingface.co/Cy-mon/Kaia-MiniMax-H3
+- [UPDATE] yichengup/minimax_h3-tyc-zs05-ltxqnorm-int8-convrot — quantization — https://huggingface.co/yichengup/minimax_h3-tyc-zs05-ltxqnorm-int8-convrot
+- [NEW] andrewbobrov38/MiniMax-H3 — LoRA — https://huggingface.co/andrewbobrov38/MiniMax-H3
+- [UPDATE] jh27kim/MiniMax-H3-Ref2VA-4step — LoRA — https://huggingface.co/jh27kim/MiniMax-H3-Ref2VA-4step
 - [UPDATE] javawock7618/comfy-MiniMax-H3-workflows — LoRA — https://huggingface.co/javawock7618/comfy-MiniMax-H3-workflows
-- [UPDATE] manateelazycat/MiniMax-H3-Duo-AIPod — LoRA — https://huggingface.co/manateelazycat/MiniMax-H3-Duo-AIPod
-- [UPDATE] Alissonerdx/TE-PK-Minimax-H3 — LoRA — https://huggingface.co/Alissonerdx/TE-PK-Minimax-H3
-- [UPDATE] manateelazycat/MiniMax-H3-Image-AIPod — utility — https://huggingface.co/manateelazycat/MiniMax-H3-Image-AIPod
-- [NEW] linkqpsfa/minimax-h3-image-edit-weights — quantization — https://huggingface.co/linkqpsfa/minimax-h3-image-edit-weights
-- [UPDATE] chdp207/minimax_h3_ref2va_LightX2V4step_Mystic05_NDE05mlp_W4A8_EdgeFP8 — quantization — https://huggingface.co/chdp207/minimax_h3_ref2va_LightX2V4step_Mystic05_NDE05mlp_W4A8_EdgeFP8
-- [UPDATE] AI-KSK/minimax-h3-digital-human-329 — base-model — https://huggingface.co/AI-KSK/minimax-h3-digital-human-329
-- [NEW] Goghor/TE-PK-Minimax-H3 — LoRA — https://huggingface.co/Goghor/TE-PK-Minimax-H3
-- [UPDATE] KazumaSensei/MiniMax-H3 — base-model — https://huggingface.co/KazumaSensei/MiniMax-H3
-- [UPDATE] Plaguekind/Minimax-H3 — LoRA — https://huggingface.co/Plaguekind/Minimax-H3
-- [NEW] darkneighbor667/Qwen-Image-2.1 — base-model — https://huggingface.co/darkneighbor667/Qwen-Image-2.1
-- [NEW] Spike30000/Qwen-Image-2.1-Turbo-Quantized — quantization — https://huggingface.co/Spike30000/Qwen-Image-2.1-Turbo-Quantized
-- [UPDATE] rockerBOO/heretic-ara-seed2-t116-Qwen-Image-2.1-PE-I2I-convrot-int8 — quantization — https://huggingface.co/rockerBOO/heretic-ara-seed2-t116-Qwen-Image-2.1-PE-I2I-convrot-int8
-- [UPDATE] KazumaSensei/Qwen-Image-2.1 — base-model — https://huggingface.co/KazumaSensei/Qwen-Image-2.1
+- [UPDATE] vienduong88/Minimax-H3-DDMix — base-model — https://huggingface.co/vienduong88/Minimax-H3-DDMix
+- [NEW] annahahn/vajunnie-summer-26-minimax-h3-image — base-model — https://huggingface.co/annahahn/vajunnie-summer-26-minimax-h3-image
+- [NEW] annahahn/kjjy-style-minimax-h3-image — base-model — https://huggingface.co/annahahn/kjjy-style-minimax-h3-image
+- [UPDATE] Harsha001/LTX-2.5-22B-dev-uncensored-ROCmFPX — LoRA — https://huggingface.co/Harsha001/LTX-2.5-22B-dev-uncensored-ROCmFPX
+- [NEW] qingfengfugang/ltx-2.5-audio-vae-bf16.safetensors — utility — https://huggingface.co/qingfengfugang/ltx-2.5-audio-vae-bf16.safetensors
+- [NEW] peyman0111/ltx-2.5 — base-model — https://huggingface.co/peyman0111/ltx-2.5
+- [UPDATE] codeShare/qwen35_image_captioning_adapter — LoRA — https://huggingface.co/codeShare/qwen35_image_captioning_adapter
+- [UPDATE] Harsha001/flux-3-image-klein-ROCmFPX — quantization — https://huggingface.co/Harsha001/flux-3-image-klein-ROCmFPX
+- [UPDATE] Comfy-Org/SeedVR2 — quantization — https://huggingface.co/Comfy-Org/SeedVR2
+- [NEW] AI-KSK/ksk-video-141-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-141-comfyui-workflows
+- [NEW] AI-KSK/ksk-video-145-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-145-comfyui-workflows
+- [NEW] AI-KSK/ksk-video-148-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-148-comfyui-workflows
+- [NEW] AI-KSK/ksk-video-9-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-9-comfyui-workflows
+- [UPDATE] AI-KSK/vace-comfyui-native-workflows-image-reference-keyframes-controlnet-video — LoRA — https://huggingface.co/AI-KSK/vace-comfyui-native-workflows-image-reference-keyframes-controlnet-video
+- [UPDATE] AI-KSK/ksk-video-1-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-1-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-153-comfyui-workflows — base-model — https://huggingface.co/AI-KSK/ksk-video-153-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-168-comfyui-workflows — base-model — https://huggingface.co/AI-KSK/ksk-video-168-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-166-comfyui-workflows — base-model — https://huggingface.co/AI-KSK/ksk-video-166-comfyui-workflows
 - [UPDATE] AI-KSK/ksk-video-221-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-221-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-150-comfyui-workflows — base-model — https://huggingface.co/AI-KSK/ksk-video-150-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-241-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-241-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-219-comfyui-workflows — utility — https://huggingface.co/AI-KSK/ksk-video-219-comfyui-workflows
