@@ -1,3 +1,3 @@
 Radar Hugging Face mis à jour
-Models suivis : 1592
-Événements du run : 45
+Models suivis : 1586
+Événements du run : 37
