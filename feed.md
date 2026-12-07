@@ -1,22 +1,27 @@
 # Radar Hugging Face
 
-Généré : 2026-12-06T23:33:07.276668+00:00
+Généré : 2026-12-07T10:24:43.086058+00:00
 
 ## Delta du run
 
+- [NEW] MobiusDevelopment/MiniMax-H3-Uncensored-Q4_K_M — quantization — https://huggingface.co/MobiusDevelopment/MiniMax-H3-Uncensored-Q4_K_M
+- [UPDATE] Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend — quantization — https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend
+- [UPDATE] taurusduan/Minimax-H3-Turbo-Fusion — LoRA — https://huggingface.co/taurusduan/Minimax-H3-Turbo-Fusion
+- [NEW] taurusduan/MiniMax-H3-Turbo-Lora-ComfyUI — LoRA — https://huggingface.co/taurusduan/MiniMax-H3-Turbo-Lora-ComfyUI
+- [UPDATE] RunningHubAI/rh-crown-vfx-high-speed-combat-boost-minimax-h3-lora — LoRA — https://huggingface.co/RunningHubAI/rh-crown-vfx-high-speed-combat-boost-minimax-h3-lora
+- [NEW] xtanqn/MiniMax-H3-fl2va-ref2va-b25-49-r1024-r0 — LoRA — https://huggingface.co/xtanqn/MiniMax-H3-fl2va-ref2va-b25-49-r1024-r0
+- [NEW] taurusduan/Minimax-H3-fl2va-ref2va-hybrid-models — quantization — https://huggingface.co/taurusduan/Minimax-H3-fl2va-ref2va-hybrid-models
+- [NEW] taurusduan/Minimax_h3_latent_Upscaler — utility — https://huggingface.co/taurusduan/Minimax_h3_latent_Upscaler
+- [UPDATE] silveroxides/MiniMax-H3_tests — LoRA — https://huggingface.co/silveroxides/MiniMax-H3_tests
 - [UPDATE] Alissonerdx/TE-PK-Minimax-H3 — LoRA — https://huggingface.co/Alissonerdx/TE-PK-Minimax-H3
-- [UPDATE] Smite79/MiniMax-H3-Longvideos — LoRA — https://huggingface.co/Smite79/MiniMax-H3-Longvideos
-- [UPDATE] sfumato-ai/MiniMax-H3-NVFP4 — LoRA — https://huggingface.co/sfumato-ai/MiniMax-H3-NVFP4
-- [UPDATE] sfumato-ai/MiniMax-H3-INT4 — LoRA — https://huggingface.co/sfumato-ai/MiniMax-H3-INT4
-- [UPDATE] ununununununununununununununununununun/MiniMax-H3-Image-Philattice — quantization — https://huggingface.co/ununununununununununununununununununun/MiniMax-H3-Image-Philattice
-- [NEW] Bmads/Qwen-Image-2.1-GearV3-LoRA — LoRA — https://huggingface.co/Bmads/Qwen-Image-2.1-GearV3-LoRA
-- [NEW] HelloClyde/Qwen-Image-2.1-Turbo-RGBA-2x-V17B — LoRA — https://huggingface.co/HelloClyde/Qwen-Image-2.1-Turbo-RGBA-2x-V17B
-- [UPDATE] quantum-suite/Qwen-Image-2.1-Quantum-MLX — quantization — https://huggingface.co/quantum-suite/Qwen-Image-2.1-Quantum-MLX
-- [NEW] blaj/Qwen-Image-2.1-Uncensored-fp16-ov — quantization — https://huggingface.co/blaj/Qwen-Image-2.1-Uncensored-fp16-ov
-- [NEW] blaj/Qwen-Image-2.1-PE-I2I-Heretic-fp16-ov — base-model — https://huggingface.co/blaj/Qwen-Image-2.1-PE-I2I-Heretic-fp16-ov
-- [NEW] blaj/Qwen-Image-2.1-PE-I2I-Heretic-int8-ov — quantization — https://huggingface.co/blaj/Qwen-Image-2.1-PE-I2I-Heretic-int8-ov
-- [NEW] blaj/Qwen-Image-2.1-PE-I2I-Heretic-int4-ov — base-model — https://huggingface.co/blaj/Qwen-Image-2.1-PE-I2I-Heretic-int4-ov
-- [NEW] blaj/Qwen-Image-2.1-Uncensored-int8-ov — quantization — https://huggingface.co/blaj/Qwen-Image-2.1-Uncensored-int8-ov
-- [NEW] blaj/Qwen-Image-2.1-PE-I2I-int4-ov — base-model — https://huggingface.co/blaj/Qwen-Image-2.1-PE-I2I-int4-ov
-- [UPDATE] EllaPriest45/Krea2_Styles — base-model — https://huggingface.co/EllaPriest45/Krea2_Styles
-- [UPDATE] EllaPriest45/Krea2_actions — LoRA — https://huggingface.co/EllaPriest45/Krea2_actions
+- [UPDATE] evankuo/MiniMax-H3-pi-H3-1.5-2Step-DWD-MNN — LoRA — https://huggingface.co/evankuo/MiniMax-H3-pi-H3-1.5-2Step-DWD-MNN
+- [NEW] ameding/Sakura-MiniMax-H3-Uncensored-GGUF — quantization — https://huggingface.co/ameding/Sakura-MiniMax-H3-Uncensored-GGUF
+- [NEW] RationallyPrime/Minimax-h3-Singularity-ref2va-v2-Pruned — quantization — https://huggingface.co/RationallyPrime/Minimax-h3-Singularity-ref2va-v2-Pruned
+- [NEW] HelioAI/Helio-MiniMax-H3-Ultra — quantization — https://huggingface.co/HelioAI/Helio-MiniMax-H3-Ultra
+- [NEW] crysisss/Qwen-Image-2.1-Uncensored-Omni-Quantized — LoRA — https://huggingface.co/crysisss/Qwen-Image-2.1-Uncensored-Omni-Quantized
+- [NEW] Donm-ai/Qwen-Image-2.1 — base-model — https://huggingface.co/Donm-ai/Qwen-Image-2.1
+- [NEW] Wa1k3r/Qwen4-35B-A3B-LexiSuite-AIO-Image — base-model — https://huggingface.co/Wa1k3r/Qwen4-35B-A3B-LexiSuite-AIO-Image
+- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-GGUF — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-GGUF
+- [NEW] tensorkelechi/qwen-image-2.1-styleref-lora — LoRA — https://huggingface.co/tensorkelechi/qwen-image-2.1-styleref-lora
+- [NEW] kakanote/lc-marigold-albedo-qwen-image-2.1 — base-model — https://huggingface.co/kakanote/lc-marigold-albedo-qwen-image-2.1
+- [NEW] Comfy-Org/Direct3D-v3 — quantization — https://huggingface.co/Comfy-Org/Direct3D-v3
