@@ -1,35 +1,43 @@
 # Radar Hugging Face
 
-Généré : 2026-12-08T03:07:22.205362+00:00
+Généré : 2026-12-08T17:01:46.312380+00:00
 
 ## Delta du run
 
+- [NEW] SweetSmile/MiniMax-H3-Hybrid-DMD-LoRA — LoRA — https://huggingface.co/SweetSmile/MiniMax-H3-Hybrid-DMD-LoRA
+- [NEW] majinN00b/MiniMax-H3-Phone-NPU — LoRA — https://huggingface.co/majinN00b/MiniMax-H3-Phone-NPU
+- [UPDATE] bp-5193/MiniMax-H3-Small — base-model — https://huggingface.co/bp-5193/MiniMax-H3-Small
+- [UPDATE] ununununununununununununununununununun/MiniMax-H3-Image-Philattice — quantization — https://huggingface.co/ununununununununununununununununununun/MiniMax-H3-Image-Philattice
+- [NEW] SOLRICKS/Natural-Facial-Motion-MiniMax-H3 — LoRA — https://huggingface.co/SOLRICKS/Natural-Facial-Motion-MiniMax-H3
+- [UPDATE] FX-FeiHou/MiniMax-H3-Remix — LoRA — https://huggingface.co/FX-FeiHou/MiniMax-H3-Remix
 - [UPDATE] Smite79/MiniMax-H3-Longvideos — LoRA — https://huggingface.co/Smite79/MiniMax-H3-Longvideos
-- [UPDATE] AXERA-TECH/MiniMax-H3-Image-AX8860 — LoRA — https://huggingface.co/AXERA-TECH/MiniMax-H3-Image-AX8860
-- [UPDATE] taurusduan/MiniMax-H3-Turbo-Lora — LoRA — https://huggingface.co/taurusduan/MiniMax-H3-Turbo-Lora
-- [NEW] merlemcdurrrmott/minimaxh3rorasmvp — base-model — https://huggingface.co/merlemcdurrrmott/minimaxh3rorasmvp
-- [NEW] odissey/MiniMax-H3 — LoRA — https://huggingface.co/odissey/MiniMax-H3
-- [NEW] Yountjuh/MiniMax-H3 — base-model — https://huggingface.co/Yountjuh/MiniMax-H3
-- [UPDATE] MobiusDevelopment/MiniMax-H3-Uncensored-Q4_K_M — quantization — https://huggingface.co/MobiusDevelopment/MiniMax-H3-Uncensored-Q4_K_M
-- [UPDATE] SOLRICKS/3D-Animation-Style-MiniMax-H3 — LoRA — https://huggingface.co/SOLRICKS/3D-Animation-Style-MiniMax-H3
-- [UPDATE] Xylolabs/LTX-2.5-Tenstorrent-Tensix — quantization — https://huggingface.co/Xylolabs/LTX-2.5-Tenstorrent-Tensix
-- [NEW] GreenGully/LTX-2.5-uncensored-v1.1-FP8 — LoRA — https://huggingface.co/GreenGully/LTX-2.5-uncensored-v1.1-FP8
-- [NEW] ZER001/ltx-2.5-freeflow — quantization — https://huggingface.co/ZER001/ltx-2.5-freeflow
-- [NEW] dejkrog/LTX-2.5-22B-dev-Q4_0_ROCMFP4.gguf — quantization — https://huggingface.co/dejkrog/LTX-2.5-22B-dev-Q4_0_ROCMFP4.gguf
-- [NEW] dejkrog/LTX-2.5-22B-dev-uncensored-ROCmFPX-bucket — base-model — https://huggingface.co/dejkrog/LTX-2.5-22B-dev-uncensored-ROCmFPX-bucket
-- [NEW] RunningHubAI/rh-ltx-2.5-22b-ic-lora-day-to-night-lora — LoRA — https://huggingface.co/RunningHubAI/rh-ltx-2.5-22b-ic-lora-day-to-night-lora
-- [UPDATE] benANONYMOUS/Qwen-Image-2.1-7B — quantization — https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-7B
-- [NEW] AXERA-TECH/Qwen-Image-2.1-AX8860 — LoRA — https://huggingface.co/AXERA-TECH/Qwen-Image-2.1-AX8860
-- [NEW] benANONYMOUS/Qwen-Image-2.1-Turbo-Uncensored-GGUF — quantization — https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-Turbo-Uncensored-GGUF
-- [NEW] NovaeonStudio/qwen-image-2.1-mflux-q8 — quantization — https://huggingface.co/NovaeonStudio/qwen-image-2.1-mflux-q8
-- [NEW] 91ArsnL/Qwen-Image-2.1-Uncensored-Omni-Quantized — LoRA — https://huggingface.co/91ArsnL/Qwen-Image-2.1-Uncensored-Omni-Quantized
-- [NEW] smalli3/Qwen-Image-2.1-Uncensored-Omni-Quantized — LoRA — https://huggingface.co/smalli3/Qwen-Image-2.1-Uncensored-Omni-Quantized
-- [UPDATE] Aisha-AI-Official/Aisha-NSFW-v5.2-Qwen-Image-2.1 — base-model — https://huggingface.co/Aisha-AI-Official/Aisha-NSFW-v5.2-Qwen-Image-2.1
-- [NEW] Aisha-AI-Official/Aisha-NSFW-v5.2-Qwen-Image-2.1-Base — base-model — https://huggingface.co/Aisha-AI-Official/Aisha-NSFW-v5.2-Qwen-Image-2.1-Base
-- [NEW] ZeyuJiang1/Qwen-Image-DaRo — base-model — https://huggingface.co/ZeyuJiang1/Qwen-Image-DaRo
-- [NEW] mosche-brain/FLUX.3-image-klein-int8-convrot — quantization — https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot
-- [UPDATE] fastforks/seedvr2 — utility — https://huggingface.co/fastforks/seedvr2
-- [UPDATE] fastforks/seedvr2-7b-bf16 — base-model — https://huggingface.co/fastforks/seedvr2-7b-bf16
-- [UPDATE] fastforks/seedvr2-3b-bf16 — base-model — https://huggingface.co/fastforks/seedvr2-3b-bf16
-- [UPDATE] fastforks/seedvr2-vae-bf16 — utility — https://huggingface.co/fastforks/seedvr2-vae-bf16
-- [NEW] RhoCassiopeiae/SeedVR2-3B-Chromastering — quantization — https://huggingface.co/RhoCassiopeiae/SeedVR2-3B-Chromastering
+- [UPDATE] DiffSynth-Studio/MiniMax-H3-Image-EntroPack — quantization — https://huggingface.co/DiffSynth-Studio/MiniMax-H3-Image-EntroPack
+- [UPDATE] manateelazycat/MiniMax-H3-Image-AIPod — utility — https://huggingface.co/manateelazycat/MiniMax-H3-Image-AIPod
+- [UPDATE] QuantFunc/Minimax-H3-Quantfunc-4bit — LoRA — https://huggingface.co/QuantFunc/Minimax-H3-Quantfunc-4bit
+- [UPDATE] silveroxides/MiniMax-H3_tests — LoRA — https://huggingface.co/silveroxides/MiniMax-H3_tests
+- [NEW] majinN00b/LTX-2.5-Phone-NPU — quantization — https://huggingface.co/majinN00b/LTX-2.5-Phone-NPU
+- [UPDATE] codeShare/qwen35_image_captioning_adapter — LoRA — https://huggingface.co/codeShare/qwen35_image_captioning_adapter
+- [NEW] acedatacloud/QwenImageAPI — base-model — https://huggingface.co/acedatacloud/QwenImageAPI
+- [NEW] Poij134/Qwen-Image-2.1-Uncensored-Abenzerps-GGUF — quantization — https://huggingface.co/Poij134/Qwen-Image-2.1-Uncensored-Abenzerps-GGUF
+- [NEW] Poij134/Qwen-Image-GenatomyFixer — LoRA — https://huggingface.co/Poij134/Qwen-Image-GenatomyFixer
+- [NEW] Poij134/Qwen-Image-2.1 — base-model — https://huggingface.co/Poij134/Qwen-Image-2.1
+- [NEW] Poij134/Qwen-Image-2.1-Consistency-LoRA — LoRA — https://huggingface.co/Poij134/Qwen-Image-2.1-Consistency-LoRA
+- [NEW] Poij134/Qwen-Image-Genitalia-Anatomy-Fix-NSFW-LoRA-v1 — LoRA — https://huggingface.co/Poij134/Qwen-Image-Genitalia-Anatomy-Fix-NSFW-LoRA-v1
+- [NEW] MMQDD/Qwen-Image-SpaG-DiT — LoRA — https://huggingface.co/MMQDD/Qwen-Image-SpaG-DiT
+- [UPDATE] tensorkelechi/qwen-image-2.1-styleref-lora — LoRA — https://huggingface.co/tensorkelechi/qwen-image-2.1-styleref-lora
+- [NEW] tiggychan/Qwen-Image-2.1-MNN-Q4_K_M — quantization — https://huggingface.co/tiggychan/Qwen-Image-2.1-MNN-Q4_K_M
+- [UPDATE] AXERA-TECH/Qwen-Image-2.1-AX8860 — LoRA — https://huggingface.co/AXERA-TECH/Qwen-Image-2.1-AX8860
+- [NEW] RunningHubAI/rh-qwen-image-lora-2098743751777804290 — LoRA — https://huggingface.co/RunningHubAI/rh-qwen-image-lora-2098743751777804290
+- [NEW] shiliuZ/Qwen-Image-2.1-Uncensored-Omni-Quantized — LoRA — https://huggingface.co/shiliuZ/Qwen-Image-2.1-Uncensored-Omni-Quantized
+- [NEW] Therrym37/Qwen-Image-2.1-Uncensored-Omni-Quantized — LoRA — https://huggingface.co/Therrym37/Qwen-Image-2.1-Uncensored-Omni-Quantized
+- [NEW] benANONYMOUS/Qwen-Image-2.1-7B-Uncensored-GGUF — quantization — https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-7B-Uncensored-GGUF
+- [UPDATE] YoAiKimia/Qwen-Image — base-model — https://huggingface.co/YoAiKimia/Qwen-Image
+- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-MLX-8bit — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-MLX-8bit
+- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-MLX-4bit — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-MLX-4bit
+- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-GGUF — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-GGUF
+- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored — utility — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored
+- [NEW] bonsaiai/flux-3-image-klein — base-model — https://huggingface.co/bonsaiai/flux-3-image-klein
+- [NEW] DiffSynth-Studio/flux-3-image-klein-entropack — LoRA — https://huggingface.co/DiffSynth-Studio/flux-3-image-klein-entropack
+- [NEW] GJMGIM/videoem-qwen3-nextqa-lora — LoRA — https://huggingface.co/GJMGIM/videoem-qwen3-nextqa-lora
+- [NEW] WolverBEan/SANA-Video-2.5-INT4-ComfyUI — base-model — https://huggingface.co/WolverBEan/SANA-Video-2.5-INT4-ComfyUI
+- [NEW] StudioYebisu-ship-it/SANA-Video-2.5-FineQuant-ComfyUI — quantization — https://huggingface.co/StudioYebisu-ship-it/SANA-Video-2.5-FineQuant-ComfyUI
