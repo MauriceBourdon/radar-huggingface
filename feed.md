@@ -1,34 +1,26 @@
 # Radar Hugging Face
 
-Généré : 2026-12-09T19:18:05.778618+00:00
+Généré : 2026-12-10T09:54:15.769019+00:00
 
 ## Delta du run
 
-- [UPDATE] SweetSmile/MiniMax-H3-Hybrid-sweetsmile-LoRA — LoRA — https://huggingface.co/SweetSmile/MiniMax-H3-Hybrid-sweetsmile-LoRA
-- [NEW] mimba/minimax-h3-fp8-turbo — quantization — https://huggingface.co/mimba/minimax-h3-fp8-turbo
-- [UPDATE] iamgroot1212/minimax-h3-loras — LoRA — https://huggingface.co/iamgroot1212/minimax-h3-loras
+- [UPDATE] ibyteohdear/MiniMax-H3-Pruned-LightX8-hybrid-Fused — quantization — https://huggingface.co/ibyteohdear/MiniMax-H3-Pruned-LightX8-hybrid-Fused
+- [UPDATE] ibyteohdear/MiniMax-H3-Pruned-DMD-FL2VA-Turbo-Fused — quantization — https://huggingface.co/ibyteohdear/MiniMax-H3-Pruned-DMD-FL2VA-Turbo-Fused
+- [UPDATE] merlemcdurrrmott/minimaxh3rorasmvp — base-model — https://huggingface.co/merlemcdurrrmott/minimaxh3rorasmvp
 - [UPDATE] Bolt-367/minimax-h3-serverless — base-model — https://huggingface.co/Bolt-367/minimax-h3-serverless
-- [UPDATE] SOLRICKS/Natural-Facial-Motion-MiniMax-H3 — LoRA — https://huggingface.co/SOLRICKS/Natural-Facial-Motion-MiniMax-H3
-- [UPDATE] QuantFunc/Minimax-H3-Quantfunc-4bit — LoRA — https://huggingface.co/QuantFunc/Minimax-H3-Quantfunc-4bit
-- [UPDATE] Markus077/minimax-h3-custom-charles_curran_agi_step1250 — base-model — https://huggingface.co/Markus077/minimax-h3-custom-charles_curran_agi_step1250
+- [UPDATE] nvidia/MiniMax-H3-NVFP4 — quantization — https://huggingface.co/nvidia/MiniMax-H3-NVFP4
+- [UPDATE] elismasilva/minimax_h3_int8_convrot256_g128 — quantization — https://huggingface.co/elismasilva/minimax_h3_int8_convrot256_g128
 - [UPDATE] Smite79/MiniMax-H3-Longvideos — LoRA — https://huggingface.co/Smite79/MiniMax-H3-Longvideos
-- [NEW] Jugan1996/LTX-2-19B-WarpBit-T2.5 — quantization — https://huggingface.co/Jugan1996/LTX-2-19B-WarpBit-T2.5
-- [UPDATE] CQdesign/LTX-2.5-CQ-Video-and-Image-Enhancer-LoRAs — LoRA — https://huggingface.co/CQdesign/LTX-2.5-CQ-Video-and-Image-Enhancer-LoRAs
-- [NEW] eslidiingz/ltx-2.5-mlx-q8 — LoRA — https://huggingface.co/eslidiingz/ltx-2.5-mlx-q8
-- [NEW] adnermo/sts2-event-art-qwen-image-2512-lora — LoRA — https://huggingface.co/adnermo/sts2-event-art-qwen-image-2512-lora
-- [NEW] nam194/Qwen-Image-2.1-Uncensored-Omni-Quantized — LoRA — https://huggingface.co/nam194/Qwen-Image-2.1-Uncensored-Omni-Quantized
-- [UPDATE] codeShare/qwen35_image_captioning_adapter — LoRA — https://huggingface.co/codeShare/qwen35_image_captioning_adapter
-- [UPDATE] hex-community/qwen-image-2512 — LoRA — https://huggingface.co/hex-community/qwen-image-2512
-- [NEW] dn6/qwen-image-2.1-sdnq-int4 — LoRA — https://huggingface.co/dn6/qwen-image-2.1-sdnq-int4
-- [UPDATE] makisekurisu-jp/Qwen-Image-2.1-Heretic — quantization — https://huggingface.co/makisekurisu-jp/Qwen-Image-2.1-Heretic
-- [NEW] morphcam/Qwen-Image-Edit-2509 — adapter — https://huggingface.co/morphcam/Qwen-Image-Edit-2509
-- [NEW] morphcam/Qwen-Image-Edit-2509-GGUF — quantization — https://huggingface.co/morphcam/Qwen-Image-Edit-2509-GGUF
-- [UPDATE] softandsweet/qwen-qwen-image-2-1-rngd-fxbex — adapter — https://huggingface.co/softandsweet/qwen-qwen-image-2-1-rngd-fxbex
-- [NEW] Agustin1987/flux-3-image-klein-pup — base-model — https://huggingface.co/Agustin1987/flux-3-image-klein-pup
-- [NEW] RhoCassiopeiae/SeedVR2-7B-Chromastering — quantization — https://huggingface.co/RhoCassiopeiae/SeedVR2-7B-Chromastering
-- [NEW] RhoCassiopeiae/SeedVR2-7B-Sharp-Chromastering — quantization — https://huggingface.co/RhoCassiopeiae/SeedVR2-7B-Sharp-Chromastering
-- [UPDATE] RhoCassiopeiae/SeedVR2-3B-Chromastering — quantization — https://huggingface.co/RhoCassiopeiae/SeedVR2-3B-Chromastering
-- [UPDATE] StudioYebisu-ship-it/SANA-Video-2.5-FineQuant-ComfyUI — quantization — https://huggingface.co/StudioYebisu-ship-it/SANA-Video-2.5-FineQuant-ComfyUI
-- [NEW] Comfy-Org/Qwen3-VL — quantization — https://huggingface.co/Comfy-Org/Qwen3-VL
+- [UPDATE] elismasilva/minimax_h3_video_custom_blocks — quantization — https://huggingface.co/elismasilva/minimax_h3_video_custom_blocks
+- [UPDATE] Jugan1996/LTX-2-19B-WarpBit-T2.5 — quantization — https://huggingface.co/Jugan1996/LTX-2-19B-WarpBit-T2.5
+- [NEW] ming0531/ForceEdit-Qwen-Image-Edit-2511 — LoRA — https://huggingface.co/ming0531/ForceEdit-Qwen-Image-Edit-2511
+- [UPDATE] ZeyuJiang1/Qwen-Image-DaRo — LoRA — https://huggingface.co/ZeyuJiang1/Qwen-Image-DaRo
+- [NEW] Matty777/qwen-image-edit-plus-nsfw-lora — LoRA — https://huggingface.co/Matty777/qwen-image-edit-plus-nsfw-lora
+- [NEW] sunandbean/qwen-image-edit-2511-p100a — LoRA — https://huggingface.co/sunandbean/qwen-image-edit-2511-p100a
+- [NEW] ThakiCloud/Qwen-Image-2.1-FewStep-v0.1 — LoRA — https://huggingface.co/ThakiCloud/Qwen-Image-2.1-FewStep-v0.1
+- [NEW] julienkay/SeedVR2-text-embeds — base-model — https://huggingface.co/julienkay/SeedVR2-text-embeds
+- [NEW] GJMGIM/video-em-qwen2.5-7b-cot-lora — LoRA — https://huggingface.co/GJMGIM/video-em-qwen2.5-7b-cot-lora
+- [NEW] lightx2v/SenseNova-Realita-V1.0-FP8 — quantization — https://huggingface.co/lightx2v/SenseNova-Realita-V1.0-FP8
+- [NEW] lightx2v/SenseNova-Realita-V1.0-GGUF — quantization — https://huggingface.co/lightx2v/SenseNova-Realita-V1.0-GGUF
+- [NEW] lightx2v/SenseNova-Realita-V1.0 — base-model — https://huggingface.co/lightx2v/SenseNova-Realita-V1.0
 - [UPDATE] Comfy-Org/PAN2 — quantization — https://huggingface.co/Comfy-Org/PAN2
-- [UPDATE] Comfy-Org/BiRefNet-v2 — base-model — https://huggingface.co/Comfy-Org/BiRefNet-v2
