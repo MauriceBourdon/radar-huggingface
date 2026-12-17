@@ -1,34 +1,25 @@
 # Radar Hugging Face
 
-Généré : 2026-12-17T01:53:05.908544+00:00
+Généré : 2026-12-17T11:51:42.942338+00:00
 
 ## Delta du run
 
+- [UPDATE] ibyteohdear/MiniMax-H3-Pruned-DMD-FL2VA-Turbo-Fused — quantization — https://huggingface.co/ibyteohdear/MiniMax-H3-Pruned-DMD-FL2VA-Turbo-Fused
+- [UPDATE] Jugan1996/MiniMax-H3-Image-WarpBit-T2.5 — quantization — https://huggingface.co/Jugan1996/MiniMax-H3-Image-WarpBit-T2.5
+- [UPDATE] Jugan1996/MiniMax-H3-Image-WarpBit-H4 — quantization — https://huggingface.co/Jugan1996/MiniMax-H3-Image-WarpBit-H4
+- [NEW] Goghor/MiniMax-H3-FITQ — LoRA — https://huggingface.co/Goghor/MiniMax-H3-FITQ
+- [UPDATE] AiNinja94/MiniMax-H3 — base-model — https://huggingface.co/AiNinja94/MiniMax-H3
+- [UPDATE] Jugan1996/LTX-2.5-22B-WarpBit-T2.5 — quantization — https://huggingface.co/Jugan1996/LTX-2.5-22B-WarpBit-T2.5
+- [UPDATE] Jugan1996/LTX-2.5-22B-WarpBit-H4 — quantization — https://huggingface.co/Jugan1996/LTX-2.5-22B-WarpBit-H4
+- [UPDATE] Jugan1996/LTX-2-19B-WarpBit-T2.5 — quantization — https://huggingface.co/Jugan1996/LTX-2-19B-WarpBit-T2.5
+- [UPDATE] Jugan1996/Qwen-Image-2512-WarpBit-T2.5 — quantization — https://huggingface.co/Jugan1996/Qwen-Image-2512-WarpBit-T2.5
+- [UPDATE] Jugan1996/Qwen-Image-2512-WarpBit-H4 — quantization — https://huggingface.co/Jugan1996/Qwen-Image-2512-WarpBit-H4
 - [UPDATE] AbstractPhil/qwen-symbolic-thinking-image-training — LoRA — https://huggingface.co/AbstractPhil/qwen-symbolic-thinking-image-training
-- [NEW] Alex091212/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1 — LoRA — https://huggingface.co/Alex091212/Qwen-Image-2.1-Uncensored-Omni-LoRA-v0.1
-- [NEW] nuvoid/radiance-seedvr2-3b-fp8 — quantization — https://huggingface.co/nuvoid/radiance-seedvr2-3b-fp8
-- [UPDATE] AI-KSK/ksk-video-233-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-233-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-232-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-232-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-230-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-230-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-228-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-228-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-223-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-223-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-221-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-221-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-220-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-220-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-219-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-219-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-217-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-217-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-216-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-216-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-215-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-215-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-214-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-214-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-208-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-208-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-207-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-207-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-206-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-206-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-205-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-205-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-203-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-203-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-200-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-200-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-198-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-198-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-197-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-197-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-195-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-195-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-165-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-165-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-164-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-164-comfyui-workflows
-- [UPDATE] AI-KSK/ksk-video-194-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-194-comfyui-workflows
-- [NEW] Comfy-Org/Comfy-Tatami — LoRA — https://huggingface.co/Comfy-Org/Comfy-Tatami
+- [NEW] j0eyhu/Qwen-Image-2.1-Uncensored-Omni-W4A8-ConvRot — LoRA — https://huggingface.co/j0eyhu/Qwen-Image-2.1-Uncensored-Omni-W4A8-ConvRot
+- [NEW] AlanB-69/Qwen-Image-2.1-Uncensored-Omni-Quantized — LoRA — https://huggingface.co/AlanB-69/Qwen-Image-2.1-Uncensored-Omni-Quantized
+- [NEW] RunningHubAI/rh-ilabtoy-lora-for-qwen-image-lora — LoRA — https://huggingface.co/RunningHubAI/rh-ilabtoy-lora-for-qwen-image-lora
+- [UPDATE] loom-draft/BennyDaBall-Qwen3-4b-Z-Image-Turbo-AbliteratedV1-loom — quantization — https://huggingface.co/loom-draft/BennyDaBall-Qwen3-4b-Z-Image-Turbo-AbliteratedV1-loom
+- [UPDATE] ReSerendipity/lora-qwen-image — LoRA — https://huggingface.co/ReSerendipity/lora-qwen-image
+- [UPDATE] loom-draft/AtomicChat-FLUX-3-Image-Klein-pup-Uncensored-loom — quantization — https://huggingface.co/loom-draft/AtomicChat-FLUX-3-Image-Klein-pup-Uncensored-loom
+- [NEW] ocean824/omega-video-lora-lance-gen1 — LoRA — https://huggingface.co/ocean824/omega-video-lora-lance-gen1
+- [UPDATE] Comfy-Org/Comfy-Tatami — LoRA — https://huggingface.co/Comfy-Org/Comfy-Tatami
