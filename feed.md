@@ -1,25 +1,22 @@
 # Radar Hugging Face
 
-Généré : 2026-12-17T11:51:42.942338+00:00
+Généré : 2026-12-17T18:35:01.171056+00:00
 
 ## Delta du run
 
+- [UPDATE] ibyteohdear/MiniMax-H3-Pruned-LightX8-hybrid-Fused — quantization — https://huggingface.co/ibyteohdear/MiniMax-H3-Pruned-LightX8-hybrid-Fused
 - [UPDATE] ibyteohdear/MiniMax-H3-Pruned-DMD-FL2VA-Turbo-Fused — quantization — https://huggingface.co/ibyteohdear/MiniMax-H3-Pruned-DMD-FL2VA-Turbo-Fused
-- [UPDATE] Jugan1996/MiniMax-H3-Image-WarpBit-T2.5 — quantization — https://huggingface.co/Jugan1996/MiniMax-H3-Image-WarpBit-T2.5
-- [UPDATE] Jugan1996/MiniMax-H3-Image-WarpBit-H4 — quantization — https://huggingface.co/Jugan1996/MiniMax-H3-Image-WarpBit-H4
-- [NEW] Goghor/MiniMax-H3-FITQ — LoRA — https://huggingface.co/Goghor/MiniMax-H3-FITQ
-- [UPDATE] AiNinja94/MiniMax-H3 — base-model — https://huggingface.co/AiNinja94/MiniMax-H3
-- [UPDATE] Jugan1996/LTX-2.5-22B-WarpBit-T2.5 — quantization — https://huggingface.co/Jugan1996/LTX-2.5-22B-WarpBit-T2.5
-- [UPDATE] Jugan1996/LTX-2.5-22B-WarpBit-H4 — quantization — https://huggingface.co/Jugan1996/LTX-2.5-22B-WarpBit-H4
-- [UPDATE] Jugan1996/LTX-2-19B-WarpBit-T2.5 — quantization — https://huggingface.co/Jugan1996/LTX-2-19B-WarpBit-T2.5
-- [UPDATE] Jugan1996/Qwen-Image-2512-WarpBit-T2.5 — quantization — https://huggingface.co/Jugan1996/Qwen-Image-2512-WarpBit-T2.5
-- [UPDATE] Jugan1996/Qwen-Image-2512-WarpBit-H4 — quantization — https://huggingface.co/Jugan1996/Qwen-Image-2512-WarpBit-H4
-- [UPDATE] AbstractPhil/qwen-symbolic-thinking-image-training — LoRA — https://huggingface.co/AbstractPhil/qwen-symbolic-thinking-image-training
-- [NEW] j0eyhu/Qwen-Image-2.1-Uncensored-Omni-W4A8-ConvRot — LoRA — https://huggingface.co/j0eyhu/Qwen-Image-2.1-Uncensored-Omni-W4A8-ConvRot
-- [NEW] AlanB-69/Qwen-Image-2.1-Uncensored-Omni-Quantized — LoRA — https://huggingface.co/AlanB-69/Qwen-Image-2.1-Uncensored-Omni-Quantized
-- [NEW] RunningHubAI/rh-ilabtoy-lora-for-qwen-image-lora — LoRA — https://huggingface.co/RunningHubAI/rh-ilabtoy-lora-for-qwen-image-lora
-- [UPDATE] loom-draft/BennyDaBall-Qwen3-4b-Z-Image-Turbo-AbliteratedV1-loom — quantization — https://huggingface.co/loom-draft/BennyDaBall-Qwen3-4b-Z-Image-Turbo-AbliteratedV1-loom
-- [UPDATE] ReSerendipity/lora-qwen-image — LoRA — https://huggingface.co/ReSerendipity/lora-qwen-image
-- [UPDATE] loom-draft/AtomicChat-FLUX-3-Image-Klein-pup-Uncensored-loom — quantization — https://huggingface.co/loom-draft/AtomicChat-FLUX-3-Image-Klein-pup-Uncensored-loom
-- [NEW] ocean824/omega-video-lora-lance-gen1 — LoRA — https://huggingface.co/ocean824/omega-video-lora-lance-gen1
-- [UPDATE] Comfy-Org/Comfy-Tatami — LoRA — https://huggingface.co/Comfy-Org/Comfy-Tatami
+- [NEW] akatz-ai/MiniMax-H3-Character-Swap-LoRA — LoRA — https://huggingface.co/akatz-ai/MiniMax-H3-Character-Swap-LoRA
+- [UPDATE] PotatoForge/minimax-h3-mini-loras-experiments — LoRA — https://huggingface.co/PotatoForge/minimax-h3-mini-loras-experiments
+- [UPDATE] Xylolabs/MiniMax-H3-Image-Tenstorrent-Tensix — quantization — https://huggingface.co/Xylolabs/MiniMax-H3-Image-Tenstorrent-Tensix
+- [UPDATE] Xylolabs/MiniMax-H3-Image-NVFP4 — quantization — https://huggingface.co/Xylolabs/MiniMax-H3-Image-NVFP4
+- [UPDATE] SOLRICKS/Silent-Acting-MiniMax-H3 — LoRA — https://huggingface.co/SOLRICKS/Silent-Acting-MiniMax-H3
+- [NEW] Yuii06/WAN2.2-IMAGE-TO-VIDEO-LIGHTNING — base-model — https://huggingface.co/Yuii06/WAN2.2-IMAGE-TO-VIDEO-LIGHTNING
+- [NEW] strangelab/Qwen-Image-2.1-Text-Encoder-sd.cpp-GGUF — quantization — https://huggingface.co/strangelab/Qwen-Image-2.1-Text-Encoder-sd.cpp-GGUF
+- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-MLX-8bit — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-MLX-8bit
+- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-MLX-4bit — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-MLX-4bit
+- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored — utility — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored
+- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-GGUF — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-GGUF
+- [NEW] strangelab/Qwen-Image-Edit-Text-Encoder-ComfyUI-GGUF — quantization — https://huggingface.co/strangelab/Qwen-Image-Edit-Text-Encoder-ComfyUI-GGUF
+- [NEW] maxexcloo/seedvr2-3b-radiance — quantization — https://huggingface.co/maxexcloo/seedvr2-3b-radiance
+- [NEW] GJMGIM/qwen25-vl-7b-videomme-lora-v3-600sm — LoRA — https://huggingface.co/GJMGIM/qwen25-vl-7b-videomme-lora-v3-600sm
