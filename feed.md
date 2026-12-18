@@ -1,16 +1,9 @@
 # Radar Hugging Face
 
-Généré : 2026-12-18T00:55:28.404816+00:00
+Généré : 2026-12-18T07:02:16.510275+00:00
 
 ## Delta du run
 
-- [NEW] maxexcloo/minimax-h3-image-radiance — quantization — https://huggingface.co/maxexcloo/minimax-h3-image-radiance
-- [UPDATE] BobMcoy/Minimax-H3-Temporal-Latent-Upscaler — LoRA — https://huggingface.co/BobMcoy/Minimax-H3-Temporal-Latent-Upscaler
-- [UPDATE] iamgroot1212/minimax-h3-loras — LoRA — https://huggingface.co/iamgroot1212/minimax-h3-loras
-- [NEW] RunningHubAI/rh-allin-dance-minimax-h3-lora — LoRA — https://huggingface.co/RunningHubAI/rh-allin-dance-minimax-h3-lora
-- [NEW] kyonjova/Qwen-Image-2.1-FLARE — quantization — https://huggingface.co/kyonjova/Qwen-Image-2.1-FLARE
-- [NEW] kyonjova/Qwen-Image-2.1-Turbo-FLARE — quantization — https://huggingface.co/kyonjova/Qwen-Image-2.1-Turbo-FLARE
-- [NEW] TraitorYomi/DiT-Reward-Qwen-Image — utility — https://huggingface.co/TraitorYomi/DiT-Reward-Qwen-Image
-- [NEW] NextGen-Institute/qwen-image-2.1-onnx-hydrotutor — LoRA — https://huggingface.co/NextGen-Institute/qwen-image-2.1-onnx-hydrotutor
-- [UPDATE] StuartRiffle/FLUX-3-Image-Klein-Flashbang — quantization — https://huggingface.co/StuartRiffle/FLUX-3-Image-Klein-Flashbang
-- [UPDATE] GJMGIM/qwen25-vl-7b-videomme-lora-v3-600sm — LoRA — https://huggingface.co/GJMGIM/qwen25-vl-7b-videomme-lora-v3-600sm
+- [UPDATE] QuantFunc/Minimax-H3-Quantfunc-4bit — LoRA — https://huggingface.co/QuantFunc/Minimax-H3-Quantfunc-4bit
+- [NEW] 0001hmnt/MINIMAX-H3-Paizuri-Titfuck-With-Thrusting-Squeeze-I2V — base-model — https://huggingface.co/0001hmnt/MINIMAX-H3-Paizuri-Titfuck-With-Thrusting-Squeeze-I2V
+- [UPDATE] AST-1320/Qwen-Image-Edit-Diffusers — base-model — https://huggingface.co/AST-1320/Qwen-Image-Edit-Diffusers
