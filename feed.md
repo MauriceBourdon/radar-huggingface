@@ -1,26 +1,45 @@
 # Radar Hugging Face
 
-Généré : 2026-12-18T15:54:35.183164+00:00
+Généré : 2026-12-18T21:16:29.772621+00:00
 
 ## Delta du run
 
-- [NEW] WaveCut/MiniMax-H3-Image-Pruned — quantization — https://huggingface.co/WaveCut/MiniMax-H3-Image-Pruned
-- [NEW] WaveCut/MiniMax-H3-OrbitQuant-W4A4 — quantization — https://huggingface.co/WaveCut/MiniMax-H3-OrbitQuant-W4A4
+- [UPDATE] Xylolabs/MiniMax-H3-Image-Tenstorrent-Tensix — quantization — https://huggingface.co/Xylolabs/MiniMax-H3-Image-Tenstorrent-Tensix
+- [NEW] iamkaikai/MiniMax-H3-Single-Frame-VAE-500K — quantization — https://huggingface.co/iamkaikai/MiniMax-H3-Single-Frame-VAE-500K
+- [UPDATE] infosave/MiniMax-H3-Tiny-FewStep-cmf — quantization — https://huggingface.co/infosave/MiniMax-H3-Tiny-FewStep-cmf
+- [NEW] infosave/MiniMax-H3-Turbo-cmf — LoRA — https://huggingface.co/infosave/MiniMax-H3-Turbo-cmf
+- [NEW] infosave/MiniMax-H3-Image-cmf — quantization — https://huggingface.co/infosave/MiniMax-H3-Image-cmf
 - [UPDATE] QuantFunc/Minimax-H3-Quantfunc-4bit — LoRA — https://huggingface.co/QuantFunc/Minimax-H3-Quantfunc-4bit
-- [UPDATE] Hearmeman/minimax-h3-loras — LoRA — https://huggingface.co/Hearmeman/minimax-h3-loras
-- [NEW] mickmumpitz/MiniMax-H3-Image-360-ERP-LoRA — LoRA — https://huggingface.co/mickmumpitz/MiniMax-H3-Image-360-ERP-LoRA
-- [UPDATE] merlemcdurrrmott/minimaxh3rorasmvp — base-model — https://huggingface.co/merlemcdurrrmott/minimaxh3rorasmvp
-- [UPDATE] AXERA-TECH/MiniMax-H3-AX8860 — quantization — https://huggingface.co/AXERA-TECH/MiniMax-H3-AX8860
-- [NEW] AST-1320/Wan2.2-Image-To-Video-Space-Files — base-model — https://huggingface.co/AST-1320/Wan2.2-Image-To-Video-Space-Files
-- [NEW] ritas44/WAN2.2-IMAGE-TO-VIDEO-LIGHTNING — base-model — https://huggingface.co/ritas44/WAN2.2-IMAGE-TO-VIDEO-LIGHTNING
-- [NEW] MESHIVEAI/Qwen-Image-2512-NVFP4 — LoRA — https://huggingface.co/MESHIVEAI/Qwen-Image-2512-NVFP4
-- [NEW] keochansothea/Qwen_Image_Edit_Try_On_Clothes — LoRA — https://huggingface.co/keochansothea/Qwen_Image_Edit_Try_On_Clothes
-- [NEW] keochansothea/Qwen-Image-Edit-2511 — LoRA — https://huggingface.co/keochansothea/Qwen-Image-Edit-2511
-- [NEW] keochansothea/Qwen-Image-2512 — base-model — https://huggingface.co/keochansothea/Qwen-Image-2512
-- [UPDATE] ReSerendipity/lora-qwen-image — LoRA — https://huggingface.co/ReSerendipity/lora-qwen-image
-- [UPDATE] strangelab/Qwen-Image-2.1-Text-Encoder-sd.cpp-GGUF — quantization — https://huggingface.co/strangelab/Qwen-Image-2.1-Text-Encoder-sd.cpp-GGUF
+- [UPDATE] infosave/LTX-2.5-cmf — quantization — https://huggingface.co/infosave/LTX-2.5-cmf
 - [UPDATE] codeShare/qwen35_image_captioning_adapter — LoRA — https://huggingface.co/codeShare/qwen35_image_captioning_adapter
-- [NEW] prithivMLmods/AnyImage-Heatmap-QwenImage2.1-Adapted-v2.0 — LoRA — https://huggingface.co/prithivMLmods/AnyImage-Heatmap-QwenImage2.1-Adapted-v2.0
-- [NEW] Jamesyd/qwen-image-2.1-turbo-pixel-art-lora — LoRA — https://huggingface.co/Jamesyd/qwen-image-2.1-turbo-pixel-art-lora
-- [NEW] 1232e3d/Noct-Q-Uncensored-Qwen-Image-2.1 — LoRA — https://huggingface.co/1232e3d/Noct-Q-Uncensored-Qwen-Image-2.1
-- [NEW] keochansothea/SeedVR2-3B — base-model — https://huggingface.co/keochansothea/SeedVR2-3B
+- [UPDATE] strangelab/Qwen-Image-Edit-Text-Encoder-ComfyUI-GGUF — quantization — https://huggingface.co/strangelab/Qwen-Image-Edit-Text-Encoder-ComfyUI-GGUF
+- [UPDATE] ReSerendipity/lora-qwen-image — LoRA — https://huggingface.co/ReSerendipity/lora-qwen-image
+- [NEW] infosave/Qwen-Image-2.1-Uncensored-CMF — quantization — https://huggingface.co/infosave/Qwen-Image-2.1-Uncensored-CMF
+- [NEW] infosave/Qwen-Image-2.1-cmf — quantization — https://huggingface.co/infosave/Qwen-Image-2.1-cmf
+- [NEW] infosave/Qwen-Image-Edit-2509-cmf — quantization — https://huggingface.co/infosave/Qwen-Image-Edit-2509-cmf
+- [NEW] NTRanch/Qwen-Image-2.1-Uncensored-GGUF — quantization — https://huggingface.co/NTRanch/Qwen-Image-2.1-Uncensored-GGUF
+- [UPDATE] GiorgioV/Qwen-image-adv — base-model — https://huggingface.co/GiorgioV/Qwen-image-adv
+- [UPDATE] AI-KSK/ksk-video-233-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-233-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-232-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-232-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-230-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-230-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-228-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-228-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-223-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-223-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-221-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-221-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-220-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-220-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-219-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-219-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-217-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-217-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-216-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-216-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-215-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-215-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-214-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-214-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-208-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-208-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-207-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-207-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-206-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-206-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-205-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-205-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-203-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-203-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-200-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-200-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-198-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-198-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-197-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-197-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-195-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-195-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-194-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-194-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-165-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-165-comfyui-workflows
+- [UPDATE] AI-KSK/ksk-video-164-comfyui-workflows — LoRA — https://huggingface.co/AI-KSK/ksk-video-164-comfyui-workflows
