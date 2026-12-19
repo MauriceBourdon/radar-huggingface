@@ -1,15 +1,11 @@
 # Radar Hugging Face
 
-Généré : 2026-12-19T15:07:30.568805+00:00
+Généré : 2026-12-19T20:26:42.376416+00:00
 
 ## Delta du run
 
-- [NEW] DataifyResearch/Minimax-h3_Singularity_V3 — base-model — https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3
-- [UPDATE] Tomoali/MiniMax-H3-Image-ryzen-ai-npu — quantization — https://huggingface.co/Tomoali/MiniMax-H3-Image-ryzen-ai-npu
-- [NEW] orz99/mes-loras-minimax-H3 — LoRA — https://huggingface.co/orz99/mes-loras-minimax-H3
-- [NEW] WarmBloodAban/Minimax-h3_Singularity — quantization — https://huggingface.co/WarmBloodAban/Minimax-h3_Singularity
-- [UPDATE] javawock7618/comfy-MiniMax-H3-workflows — LoRA — https://huggingface.co/javawock7618/comfy-MiniMax-H3-workflows
-- [UPDATE] QuantFunc/Minimax-H3-Quantfunc-4bit — LoRA — https://huggingface.co/QuantFunc/Minimax-H3-Quantfunc-4bit
-- [UPDATE] QuantFunc/LTX-2.5-QuantFunc-4bit — quantization — https://huggingface.co/QuantFunc/LTX-2.5-QuantFunc-4bit
-- [UPDATE] codeShare/qwen35_image_captioning_adapter — LoRA — https://huggingface.co/codeShare/qwen35_image_captioning_adapter
-- [UPDATE] QuantFunc/Qwen-Image-2.1-4bit — LoRA — https://huggingface.co/QuantFunc/Qwen-Image-2.1-4bit
+- [NEW] MATLOWAI/minimax-h3-e8-e2m1-hsvd-ldlq-alpha — quantization — https://huggingface.co/MATLOWAI/minimax-h3-e8-e2m1-hsvd-ldlq-alpha
+- [NEW] SceneWorks/minimax-h3-mlx — utility — https://huggingface.co/SceneWorks/minimax-h3-mlx
+- [NEW] keochansothea/Qwen-Image-2.1 — base-model — https://huggingface.co/keochansothea/Qwen-Image-2.1
+- [NEW] thejust7/Qwen-Image-2.1-Turbo-Quantized — quantization — https://huggingface.co/thejust7/Qwen-Image-2.1-Turbo-Quantized
+- [UPDATE] loom-draft/AtomicChat-FLUX-3-Image-Klein-pup-Uncensored-loom — quantization — https://huggingface.co/loom-draft/AtomicChat-FLUX-3-Image-Klein-pup-Uncensored-loom
