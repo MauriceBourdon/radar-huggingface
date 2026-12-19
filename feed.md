@@ -1,11 +1,11 @@
 # Radar Hugging Face
 
-Généré : 2026-12-19T20:26:42.376416+00:00
+Généré : 2026-12-19T23:58:04.959390+00:00
 
 ## Delta du run
 
-- [NEW] MATLOWAI/minimax-h3-e8-e2m1-hsvd-ldlq-alpha — quantization — https://huggingface.co/MATLOWAI/minimax-h3-e8-e2m1-hsvd-ldlq-alpha
-- [NEW] SceneWorks/minimax-h3-mlx — utility — https://huggingface.co/SceneWorks/minimax-h3-mlx
-- [NEW] keochansothea/Qwen-Image-2.1 — base-model — https://huggingface.co/keochansothea/Qwen-Image-2.1
-- [NEW] thejust7/Qwen-Image-2.1-Turbo-Quantized — quantization — https://huggingface.co/thejust7/Qwen-Image-2.1-Turbo-Quantized
-- [UPDATE] loom-draft/AtomicChat-FLUX-3-Image-Klein-pup-Uncensored-loom — quantization — https://huggingface.co/loom-draft/AtomicChat-FLUX-3-Image-Klein-pup-Uncensored-loom
+- [NEW] artificialpossum/Minimax-H3-TE — base-model — https://huggingface.co/artificialpossum/Minimax-H3-TE
+- [NEW] OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA — base-model — https://huggingface.co/OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA
+- [NEW] kentskooking/MiniMax-H3-Motion-LoRAs — LoRA — https://huggingface.co/kentskooking/MiniMax-H3-Motion-LoRAs
+- [UPDATE] Pound1320/Qwen-Image-Edit-Diffusers — base-model — https://huggingface.co/Pound1320/Qwen-Image-Edit-Diffusers
+- [NEW] Titanfrm/Qwen-Image-Edit-Diffusers — quantization — https://huggingface.co/Titanfrm/Qwen-Image-Edit-Diffusers
