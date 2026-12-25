@@ -1,20 +1,20 @@
 # Radar Hugging Face
 
-Généré : 2026-12-24T19:38:21.079275+00:00
+Généré : 2026-12-25T01:37:56.171695+00:00
 
 ## Delta du run
 
-- [NEW] dimascr1978/NNL-4B-Roleplay-Heretic-Encoder-MOSS-MiniMaxH3-FP8 — quantization — https://huggingface.co/dimascr1978/NNL-4B-Roleplay-Heretic-Encoder-MOSS-MiniMaxH3-FP8
-- [UPDATE] kefallrain/MiniMax-H3-Image-Exact-adaLN-NVFP4 — quantization — https://huggingface.co/kefallrain/MiniMax-H3-Image-Exact-adaLN-NVFP4
-- [UPDATE] Xylolabs/MiniMax-H3-Image-NVFP4 — quantization — https://huggingface.co/Xylolabs/MiniMax-H3-Image-NVFP4
-- [UPDATE] ibyteohdear/MiniMax-H3-Pruned-LightX8-hybrid-Fused — quantization — https://huggingface.co/ibyteohdear/MiniMax-H3-Pruned-LightX8-hybrid-Fused
-- [UPDATE] ibyteohdear/MiniMax-H3-Pruned-DMD-FL2VA-Turbo-Fused — quantization — https://huggingface.co/ibyteohdear/MiniMax-H3-Pruned-DMD-FL2VA-Turbo-Fused
-- [UPDATE] KalponicStudio/Choloman-MiniMax-H3-Ojon — LoRA — https://huggingface.co/KalponicStudio/Choloman-MiniMax-H3-Ojon
-- [UPDATE] AmaLS367/MiniMax-H3-AmaFloat — quantization — https://huggingface.co/AmaLS367/MiniMax-H3-AmaFloat
+- [NEW] bahanio/MiniMax-H3 — base-model — https://huggingface.co/bahanio/MiniMax-H3
+- [NEW] Changlang1/minimax-h3-i8-turbo-fusion8-solvae-radiance — utility — https://huggingface.co/Changlang1/minimax-h3-i8-turbo-fusion8-solvae-radiance
 - [UPDATE] TrevSpacer/minimax-h3_p150x3 — quantization — https://huggingface.co/TrevSpacer/minimax-h3_p150x3
 - [UPDATE] TrevSpacer/Minimaxh3-Flux3-4p150 — quantization — https://huggingface.co/TrevSpacer/Minimaxh3-Flux3-4p150
-- [NEW] evankuo/Qwen-Image-2.1-MNN — LoRA — https://huggingface.co/evankuo/Qwen-Image-2.1-MNN
-- [NEW] Spike30000/Qwen-Image-Edit — utility — https://huggingface.co/Spike30000/Qwen-Image-Edit
+- [NEW] xCloudinfo/MiniMax-H3-xCloud-GGUF — LoRA — https://huggingface.co/xCloudinfo/MiniMax-H3-xCloud-GGUF
+- [UPDATE] BobMcoy/Minimax-H3-Temporal-Latent-Upscaler — utility — https://huggingface.co/BobMcoy/Minimax-H3-Temporal-Latent-Upscaler
+- [UPDATE] pmczip/MiniMaxH3_RefMod — LoRA — https://huggingface.co/pmczip/MiniMaxH3_RefMod
+- [UPDATE] codeShare/qwen35_image_captioning_adapter — LoRA — https://huggingface.co/codeShare/qwen35_image_captioning_adapter
 - [UPDATE] DerTraurigeHund/qwen-image-2.1-explicit-stage1 — utility — https://huggingface.co/DerTraurigeHund/qwen-image-2.1-explicit-stage1
-- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored — utility — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored
-- [UPDATE] StuartRiffle/FLUX-3-Image-Klein-Flashbang — quantization — https://huggingface.co/StuartRiffle/FLUX-3-Image-Klein-Flashbang
+- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-MLX-4bit — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-MLX-4bit
+- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-MLX-8bit — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-MLX-8bit
+- [UPDATE] evankuo/Qwen-Image-2.1-MNN — LoRA — https://huggingface.co/evankuo/Qwen-Image-2.1-MNN
+- [NEW] muquanta-axel-v17/ParetoDuo-Qwen-Image-2.1 — LoRA — https://huggingface.co/muquanta-axel-v17/ParetoDuo-Qwen-Image-2.1
+- [UPDATE] TrevSpacer/flux-3-image-klein_p150x1 — utility — https://huggingface.co/TrevSpacer/flux-3-image-klein_p150x1
