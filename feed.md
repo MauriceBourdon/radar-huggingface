@@ -1,33 +1,30 @@
 # Radar Hugging Face
 
-Généré : 2026-12-29T22:48:07.292286+00:00
+Généré : 2026-12-30T08:25:28.482589+00:00
 
 ## Delta du run
 
-- [UPDATE] TheAwakenOne/caricature-minimax-h3-image — LoRA — https://huggingface.co/TheAwakenOne/caricature-minimax-h3-image
-- [NEW] unNyx/minimax-h3-image-ac-uncensored-gguf — quantization — https://huggingface.co/unNyx/minimax-h3-image-ac-uncensored-gguf
-- [NEW] ggufvault/MiniMax-H3-Image-PE-GGUF — quantization — https://huggingface.co/ggufvault/MiniMax-H3-Image-PE-GGUF
-- [UPDATE] Sentinel7/minimax-h3-image — base-model — https://huggingface.co/Sentinel7/minimax-h3-image
-- [UPDATE] anyMODE/minimax-h3-fl2va-turbo-8step — LoRA — https://huggingface.co/anyMODE/minimax-h3-fl2va-turbo-8step
-- [UPDATE] saddam213/MiniMax-H3-Video-NPU2 — quantization — https://huggingface.co/saddam213/MiniMax-H3-Video-NPU2
-- [NEW] unNyx/minimax-h3-video-ac-uncensored-gguf — quantization — https://huggingface.co/unNyx/minimax-h3-video-ac-uncensored-gguf
-- [NEW] nexurlabs/minimax-h3-anime-fight-lora — LoRA — https://huggingface.co/nexurlabs/minimax-h3-anime-fight-lora
-- [UPDATE] StefanFalkok/Minimax_H3_Workflows — LoRA — https://huggingface.co/StefanFalkok/Minimax_H3_Workflows
-- [UPDATE] PotatoForge/minimax-h3-mini-turbo-loras — LoRA — https://huggingface.co/PotatoForge/minimax-h3-mini-turbo-loras
-- [NEW] justusraw/Qwen3-VL-32B-Ultra-Heretic-MiniMax-H3-INT4-ConvRot — quantization — https://huggingface.co/justusraw/Qwen3-VL-32B-Ultra-Heretic-MiniMax-H3-INT4-ConvRot
-- [UPDATE] PotatoForge/minimax-h3-mini-loras-experiments — LoRA — https://huggingface.co/PotatoForge/minimax-h3-mini-loras-experiments
-- [NEW] Hearmeman/MiniMax-H3-FL2VA-Pika — base-model — https://huggingface.co/Hearmeman/MiniMax-H3-FL2VA-Pika
+- [UPDATE] ibyteohdear/MiniMax-H3-Image-Pruned-MYSTIC-FIDELITY-MOSS-fp8 — quantization — https://huggingface.co/ibyteohdear/MiniMax-H3-Image-Pruned-MYSTIC-FIDELITY-MOSS-fp8
+- [UPDATE] ibyteohdear/MiniMax-H3-Pruned-LightX8-hybrid-Fused — quantization — https://huggingface.co/ibyteohdear/MiniMax-H3-Pruned-LightX8-hybrid-Fused
+- [UPDATE] ibyteohdear/MiniMax-H3-Pruned-DMD-FL2VA-Turbo-Fused — quantization — https://huggingface.co/ibyteohdear/MiniMax-H3-Pruned-DMD-FL2VA-Turbo-Fused
+- [NEW] Gerrybrain/MiniMax-H3t — base-model — https://huggingface.co/Gerrybrain/MiniMax-H3t
+- [NEW] unNyx/minimax-h3-image-atomicunsloth-uncensored-gguf — LoRA — https://huggingface.co/unNyx/minimax-h3-image-atomicunsloth-uncensored-gguf
+- [NEW] unNyx/minimax-h3-video-atomicunsloth-uncensored-gguf — quantization — https://huggingface.co/unNyx/minimax-h3-video-atomicunsloth-uncensored-gguf
+- [NEW] danieljs/minimax-h3-v3-bench-bundle — base-model — https://huggingface.co/danieljs/minimax-h3-v3-bench-bundle
+- [NEW] ooklj2/MiniMax-H3-Phone-NPU — LoRA — https://huggingface.co/ooklj2/MiniMax-H3-Phone-NPU
+- [UPDATE] ganbozza/minimaxh3 — base-model — https://huggingface.co/ganbozza/minimaxh3
+- [NEW] klassas/minimax-h3-obvpm-hybrid-slim — LoRA — https://huggingface.co/klassas/minimax-h3-obvpm-hybrid-slim
+- [UPDATE] rootonchair/nunchaku-lite-ltx-2.5-distilled — quantization — https://huggingface.co/rootonchair/nunchaku-lite-ltx-2.5-distilled
+- [UPDATE] rootonchair/nunchaku-lite-ltx-2.5-distilled-native — quantization — https://huggingface.co/rootonchair/nunchaku-lite-ltx-2.5-distilled-native
 - [UPDATE] Xylolabs/LTX-2.5-Tenstorrent-Tensix — quantization — https://huggingface.co/Xylolabs/LTX-2.5-Tenstorrent-Tensix
-- [NEW] tamperproofai/Qwen-Image-2.1-Turbo-Q4_0-seal — base-model — https://huggingface.co/tamperproofai/Qwen-Image-2.1-Turbo-Q4_0-seal
-- [UPDATE] Xeiron/qwen3-4b-z-image-turbo-textencoder-xeiron — quantization — https://huggingface.co/Xeiron/qwen3-4b-z-image-turbo-textencoder-xeiron
-- [UPDATE] webmp3/Sakura-Qwen-Image-2.1-Uncensored-Omni-GGUF — quantization — https://huggingface.co/webmp3/Sakura-Qwen-Image-2.1-Uncensored-Omni-GGUF
+- [UPDATE] beycanai/qwen-image-2512-realism — LoRA — https://huggingface.co/beycanai/qwen-image-2512-realism
+- [NEW] Pezcador/Qwen-Image-Edit — utility — https://huggingface.co/Pezcador/Qwen-Image-Edit
+- [NEW] OpenExplorer/Qwen-Image-2.1 — quantization — https://huggingface.co/OpenExplorer/Qwen-Image-2.1
+- [UPDATE] tamperproofai/Qwen-Image-2.1-Turbo-Q4_0-seal — quantization — https://huggingface.co/tamperproofai/Qwen-Image-2.1-Turbo-Q4_0-seal
+- [NEW] Khalars/Qwen-Image-2.1-Uncensored-Quantized — quantization — https://huggingface.co/Khalars/Qwen-Image-2.1-Uncensored-Quantized
 - [UPDATE] strangelab/Qwen-Image-2.1-ComfyUI-Text-Encoder-GGUF — quantization — https://huggingface.co/strangelab/Qwen-Image-2.1-ComfyUI-Text-Encoder-GGUF
-- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-GGUF — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-GGUF
-- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored — utility — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored
 - [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-MLX-8bit — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-MLX-8bit
 - [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-MLX-4bit — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-MLX-4bit
-- [UPDATE] YoAiKimia/Qwen-Image — base-model — https://huggingface.co/YoAiKimia/Qwen-Image
-- [UPDATE] codeShare/qwen35_image_captioning_adapter — LoRA — https://huggingface.co/codeShare/qwen35_image_captioning_adapter
-- [UPDATE] strangelab/Qwen-Image-Edit-Text-Encoder-ComfyUI-GGUF — LoRA — https://huggingface.co/strangelab/Qwen-Image-Edit-Text-Encoder-ComfyUI-GGUF
-- [UPDATE] wesjos/Qwen-Image2.1-SexyFeet-Lora — LoRA — https://huggingface.co/wesjos/Qwen-Image2.1-SexyFeet-Lora
-- [UPDATE] saddam213/FLUX.3-image-klein-base-NPU2 — quantization — https://huggingface.co/saddam213/FLUX.3-image-klein-base-NPU2
+- [UPDATE] hletrd/Qwen-Image-2.1-Uncensored-GGUF — quantization — https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored-GGUF
+- [UPDATE] saddam213/Qwen-Image-2.1-NPU2 — quantization — https://huggingface.co/saddam213/Qwen-Image-2.1-NPU2
+- [UPDATE] saddam213/Qwen-Image-2.1-Turbo-NPU2 — quantization — https://huggingface.co/saddam213/Qwen-Image-2.1-Turbo-NPU2
