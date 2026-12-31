@@ -1,22 +1,48 @@
 # Radar Hugging Face
 
-Généré : 2026-12-30T22:53:30.024181+00:00
+Généré : 2026-12-31T08:28:09.625128+00:00
 
 ## Delta du run
 
-- [NEW] ddalcu/MiniMax-H3-FL2VA-MLX-Serve-8bit — LoRA — https://huggingface.co/ddalcu/MiniMax-H3-FL2VA-MLX-Serve-8bit
-- [NEW] ddalcu/MiniMax-H3-FL2VA-MLX-Serve-4bit — LoRA — https://huggingface.co/ddalcu/MiniMax-H3-FL2VA-MLX-Serve-4bit
+- [UPDATE] Sentinel7/minimax-h3-image — base-model — https://huggingface.co/Sentinel7/minimax-h3-image
+- [NEW] rzgar/minimax_h3_ref2va_fp8_e4m3fn — LoRA — https://huggingface.co/rzgar/minimax_h3_ref2va_fp8_e4m3fn
+- [NEW] Muapi/MiniMax-H3-Max-Uncensored-API — base-model — https://huggingface.co/Muapi/MiniMax-H3-Max-Uncensored-API
+- [NEW] Muapi/MiniMax-H3-Uncensored-API — base-model — https://huggingface.co/Muapi/MiniMax-H3-Uncensored-API
+- [NEW] Saurhb353/MiniMax-H3 — base-model — https://huggingface.co/Saurhb353/MiniMax-H3
+- [NEW] renxiaojiang2008/MiniMax-H3-MaoPaJia — LoRA — https://huggingface.co/renxiaojiang2008/MiniMax-H3-MaoPaJia
+- [NEW] matlod/minimax-h3-turnaround — LoRA — https://huggingface.co/matlod/minimax-h3-turnaround
+- [NEW] MATLOWAI/minimax-h3-nvfp4 — LoRA — https://huggingface.co/MATLOWAI/minimax-h3-nvfp4
+- [UPDATE] MATLOWAI/minimax-h3-turbo-shrink — LoRA — https://huggingface.co/MATLOWAI/minimax-h3-turbo-shrink
+- [NEW] MATLOWAI/minimax-h3-fused-turbo-int8-convrot — LoRA — https://huggingface.co/MATLOWAI/minimax-h3-fused-turbo-int8-convrot
+- [UPDATE] MATLOWAI/minimax-h3-e8-e2m1-hsvd-ldlq-alpha — quantization — https://huggingface.co/MATLOWAI/minimax-h3-e8-e2m1-hsvd-ldlq-alpha
+- [NEW] MATLOWAI/MiniMax-H3-ORB360-CardSpin — LoRA — https://huggingface.co/MATLOWAI/MiniMax-H3-ORB360-CardSpin
+- [UPDATE] MATLOWAI/MiniMax-H3-Variable-Clock — LoRA — https://huggingface.co/MATLOWAI/MiniMax-H3-Variable-Clock
+- [NEW] MATLOWAI/MiniMax-H3-Motion-Adapter — LoRA — https://huggingface.co/MATLOWAI/MiniMax-H3-Motion-Adapter
+- [NEW] panhiuchuen/MiniMax-H3 — base-model — https://huggingface.co/panhiuchuen/MiniMax-H3
+- [NEW] Jimmy4846/MiniMaxH3-CondBridge-Qwen3.5-4B — quantization — https://huggingface.co/Jimmy4846/MiniMaxH3-CondBridge-Qwen3.5-4B
+- [UPDATE] kentskooking/MiniMax-H3-AnimateDiff-V2-Source — LoRA — https://huggingface.co/kentskooking/MiniMax-H3-AnimateDiff-V2-Source
+- [UPDATE] kentskooking/MiniMax-H3-AnimateDiff-LoRAs — LoRA — https://huggingface.co/kentskooking/MiniMax-H3-AnimateDiff-LoRAs
+- [UPDATE] kentskooking/MiniMax-H3-Motion-LoRAs — LoRA — https://huggingface.co/kentskooking/MiniMax-H3-Motion-LoRAs
+- [NEW] hamselvduved/MiniMax-H3 — base-model — https://huggingface.co/hamselvduved/MiniMax-H3
+- [UPDATE] unNyx/minimax-h3-video-atomicunsloth-uncensored-gguf — quantization — https://huggingface.co/unNyx/minimax-h3-video-atomicunsloth-uncensored-gguf
+- [UPDATE] unNyx/minimax-h3-image-atomicunsloth-uncensored-gguf — LoRA — https://huggingface.co/unNyx/minimax-h3-image-atomicunsloth-uncensored-gguf
 - [UPDATE] anyMODE/minimax-h3-fl2va-turbo-8step — LoRA — https://huggingface.co/anyMODE/minimax-h3-fl2va-turbo-8step
-- [NEW] Dr8g0nZ/MiniMax-H3-Image — utility — https://huggingface.co/Dr8g0nZ/MiniMax-H3-Image
-- [NEW] HyperXR/Minimax-H3-SingularityV3-x-10ErosMax-ORBIT — LoRA — https://huggingface.co/HyperXR/Minimax-H3-SingularityV3-x-10ErosMax-ORBIT
-- [UPDATE] AtomicChat/MiniMax-H3-Image-GGUF — quantization — https://huggingface.co/AtomicChat/MiniMax-H3-Image-GGUF
-- [UPDATE] AiNinja94/MiniMax-H3 — base-model — https://huggingface.co/AiNinja94/MiniMax-H3
-- [UPDATE] mlx-community/LTX-2.5-22B-Distilled-DiT-6bit — quantization — https://huggingface.co/mlx-community/LTX-2.5-22B-Distilled-DiT-6bit
-- [UPDATE] mlx-community/LTX-2.5-22B-Distilled-DiT-MXFP4-6bit-8bit-Calibrated — quantization — https://huggingface.co/mlx-community/LTX-2.5-22B-Distilled-DiT-MXFP4-6bit-8bit-Calibrated
-- [UPDATE] AtomicChat/Qwen-Image-2.1-Turbo-GGUF — quantization — https://huggingface.co/AtomicChat/Qwen-Image-2.1-Turbo-GGUF
-- [UPDATE] AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF — quantization — https://huggingface.co/AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF
-- [NEW] YannickGaspar/Qwen-Image-Edit-2509-FLARE — base-model — https://huggingface.co/YannickGaspar/Qwen-Image-Edit-2509-FLARE
-- [UPDATE] AtomicChat/FLUX-3-Image-Klein-pup-GGUF — LoRA — https://huggingface.co/AtomicChat/FLUX-3-Image-Klein-pup-GGUF
-- [UPDATE] AtomicChat/FLUX-3-Image-Klein-GGUF — quantization — https://huggingface.co/AtomicChat/FLUX-3-Image-Klein-GGUF
-- [UPDATE] AtomicChat/FLUX-3-Image-Klein-TE-Uncensored-GGUF — quantization — https://huggingface.co/AtomicChat/FLUX-3-Image-Klein-TE-Uncensored-GGUF
-- [UPDATE] AtomicChat/FLUX-3-Image-Klein-pup-Uncensored-GGUF — LoRA — https://huggingface.co/AtomicChat/FLUX-3-Image-Klein-pup-Uncensored-GGUF
+- [UPDATE] ibyteohdear/MiniMax-H3-Pruned-LightX8-hybrid-Fused — quantization — https://huggingface.co/ibyteohdear/MiniMax-H3-Pruned-LightX8-hybrid-Fused
+- [UPDATE] ibyteohdear/MiniMax-H3-Pruned-DMD-FL2VA-Turbo-Fused — quantization — https://huggingface.co/ibyteohdear/MiniMax-H3-Pruned-DMD-FL2VA-Turbo-Fused
+- [NEW] malaiwah/LTX-2.5-FLARE — quantization — https://huggingface.co/malaiwah/LTX-2.5-FLARE
+- [UPDATE] MATLOWAI/ltx-2.5-turbo-shrink — LoRA — https://huggingface.co/MATLOWAI/ltx-2.5-turbo-shrink
+- [NEW] dinever/qwen-image-2.1-omni-comfy-cache — LoRA — https://huggingface.co/dinever/qwen-image-2.1-omni-comfy-cache
+- [NEW] beatapi/qwen-image-2.1-anything2real-lora — LoRA — https://huggingface.co/beatapi/qwen-image-2.1-anything2real-lora
+- [NEW] beatapi/qwen-image-edit-2511-action-figure-lora — LoRA — https://huggingface.co/beatapi/qwen-image-edit-2511-action-figure-lora
+- [NEW] beatapi/qwen-image-2.1-anime-consistency-lora — LoRA — https://huggingface.co/beatapi/qwen-image-2.1-anime-consistency-lora
+- [NEW] Saurhb353/Qwen-Image — base-model — https://huggingface.co/Saurhb353/Qwen-Image
+- [NEW] MrRomzak/Qwen-Image-2.1-Uncensored-Omni-Quantized — LoRA — https://huggingface.co/MrRomzak/Qwen-Image-2.1-Uncensored-Omni-Quantized
+- [NEW] beatapi/qwen-image-next-scene-v2-lora — LoRA — https://huggingface.co/beatapi/qwen-image-next-scene-v2-lora
+- [NEW] beatapi/qwen-image-edit-2511-multiple-angles-lora — LoRA — https://huggingface.co/beatapi/qwen-image-edit-2511-multiple-angles-lora
+- [UPDATE] MATLOWAI/qwen-image-2.1-turbo-shrink — LoRA — https://huggingface.co/MATLOWAI/qwen-image-2.1-turbo-shrink
+- [NEW] panhiuchuen/Qwen-Image-2.1 — base-model — https://huggingface.co/panhiuchuen/Qwen-Image-2.1
+- [UPDATE] modeling247/Qwen-Image-2.1-PE-I2I-Heretic-IQ4R-RAD — quantization — https://huggingface.co/modeling247/Qwen-Image-2.1-PE-I2I-Heretic-IQ4R-RAD
+- [UPDATE] modeling247/Qwen-Image-2.1-PE-T2I-Heretic-IQ4R-RAD — quantization — https://huggingface.co/modeling247/Qwen-Image-2.1-PE-T2I-Heretic-IQ4R-RAD
+- [NEW] wesjos/Qwen-Image2.1-hurraystyle-Lora — LoRA — https://huggingface.co/wesjos/Qwen-Image2.1-hurraystyle-Lora
+- [UPDATE] Biogoly/ComfyUI-SeedVR2-LongVideo — quantization — https://huggingface.co/Biogoly/ComfyUI-SeedVR2-LongVideo
+- [NEW] lightx2v/MAGI-2-FP8 — quantization — https://huggingface.co/lightx2v/MAGI-2-FP8
