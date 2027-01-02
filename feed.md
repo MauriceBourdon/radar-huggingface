@@ -1,18 +1,22 @@
 # Radar Hugging Face
 
-Généré : 2027-01-01T17:39:20.924761+00:00
+Généré : 2027-01-02T02:08:51.688076+00:00
 
 ## Delta du run
 
-- [NEW] metalteca-tech/vdn-minimax-h3-edge — LoRA — https://huggingface.co/metalteca-tech/vdn-minimax-h3-edge
-- [UPDATE] PotatoForge/minimax-h3-mini-turbo-loras — LoRA — https://huggingface.co/PotatoForge/minimax-h3-mini-turbo-loras
-- [UPDATE] AXERA-TECH/MiniMax-H3-AX8860 — quantization — https://huggingface.co/AXERA-TECH/MiniMax-H3-AX8860
-- [UPDATE] Hearmeman/minimax-h3-loras — LoRA — https://huggingface.co/Hearmeman/minimax-h3-loras
-- [NEW] johndoe48/ltx-2.5 — base-model — https://huggingface.co/johndoe48/ltx-2.5
-- [NEW] Viswanathup436/qwen_image_edit_2509_fp8_e4m3fn.safetensors — quantization — https://huggingface.co/Viswanathup436/qwen_image_edit_2509_fp8_e4m3fn.safetensors
-- [NEW] Xylolabs/Qwen-Image-2.1-Uncensored-GGUF — quantization — https://huggingface.co/Xylolabs/Qwen-Image-2.1-Uncensored-GGUF
-- [NEW] Xylolabs/Qwen-Image-2.1-Uncensored-MLX-8bit — quantization — https://huggingface.co/Xylolabs/Qwen-Image-2.1-Uncensored-MLX-8bit
-- [NEW] Xylolabs/Qwen-Image-2.1-Uncensored-MLX-4bit — quantization — https://huggingface.co/Xylolabs/Qwen-Image-2.1-Uncensored-MLX-4bit
-- [NEW] gldroger/Qwen-Image-FP8-Encoder-BF16-VAE-ComfyUI — quantization — https://huggingface.co/gldroger/Qwen-Image-FP8-Encoder-BF16-VAE-ComfyUI
-- [NEW] hotdogs/Qwen-Image-2.1-Gufeng-Xianxia-REDQW21 — LoRA — https://huggingface.co/hotdogs/Qwen-Image-2.1-Gufeng-Xianxia-REDQW21
-- [UPDATE] Biogoly/ComfyUI-SeedVR2-LongVideo — base-model — https://huggingface.co/Biogoly/ComfyUI-SeedVR2-LongVideo
+- [NEW] HardGravy2/Minimax_H3_FLF_HardGravy_6_Step_Turbo_Merge — LoRA — https://huggingface.co/HardGravy2/Minimax_H3_FLF_HardGravy_6_Step_Turbo_Merge
+- [NEW] digitalartdynamics/facadelab-minimax-h3-mirror — LoRA — https://huggingface.co/digitalartdynamics/facadelab-minimax-h3-mirror
+- [UPDATE] kabcnd/Kenzan-MiniMax-H3-Image-20B-PinGrid-GGUF — quantization — https://huggingface.co/kabcnd/Kenzan-MiniMax-H3-Image-20B-PinGrid-GGUF
+- [NEW] RunningHubAI/rh-90sinkcelanime-minimaxh3-lora — LoRA — https://huggingface.co/RunningHubAI/rh-90sinkcelanime-minimaxh3-lora
+- [NEW] FrugalSDCPP/LTX-2.5-Distilled-INT8-INT4 — quantization — https://huggingface.co/FrugalSDCPP/LTX-2.5-Distilled-INT8-INT4
+- [UPDATE] TenStrip/LTX2.5-10Eros — LoRA — https://huggingface.co/TenStrip/LTX2.5-10Eros
+- [UPDATE] codeShare/qwen35_image_captioning_adapter — LoRA — https://huggingface.co/codeShare/qwen35_image_captioning_adapter
+- [UPDATE] FrugalSDCPP/Qwen-Image-Edit-2511-INT8-INT4 — LoRA — https://huggingface.co/FrugalSDCPP/Qwen-Image-Edit-2511-INT8-INT4
+- [UPDATE] jcartu/WARMIND-Qwen-Image-2.1-Turbo-DUO-FLARE-gb202 — utility — https://huggingface.co/jcartu/WARMIND-Qwen-Image-2.1-Turbo-DUO-FLARE-gb202
+- [NEW] iBinh/Qwen-Image-ComfyUI — utility — https://huggingface.co/iBinh/Qwen-Image-ComfyUI
+- [NEW] iBinh/Qwen-Image-2512-GGUF — quantization — https://huggingface.co/iBinh/Qwen-Image-2512-GGUF
+- [NEW] iBinh/Qwen-Image-Edit-2511-GGUF — quantization — https://huggingface.co/iBinh/Qwen-Image-Edit-2511-GGUF
+- [NEW] iBinh/Qwen-Image-GGUF — quantization — https://huggingface.co/iBinh/Qwen-Image-GGUF
+- [NEW] iBinh/Qwen-Image-2512-feitbot-bnb-4bit — quantization — https://huggingface.co/iBinh/Qwen-Image-2512-feitbot-bnb-4bit
+- [UPDATE] FrugalSDCPP/FLUX.3-Image-Klein-INT8-INT4 — quantization — https://huggingface.co/FrugalSDCPP/FLUX.3-Image-Klein-INT8-INT4
+- [NEW] reverie-studio/LTX-2-19b-LoRA-Camera-Control-Dolly-Out — LoRA — https://huggingface.co/reverie-studio/LTX-2-19b-LoRA-Camera-Control-Dolly-Out
